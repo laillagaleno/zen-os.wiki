@@ -1,0 +1,6 @@
+Programas de redes de computadores compreendem uma ampla variedade de softwares, cada um com funções específicas para ajudar na gestão, segurança, monitoramento e operação de redes. Esses programas desempenham funções fundamentais para garantir que uma rede de computadores opere eficientemente, mantenha a segurança e facilite a comunicação e o compartilhamento de recursos.
+
+## Wireshark
+O [Wireshark](https://www.wireshark.org/download.html) é uma ferramenta de software de código aberto amplamente reconhecida e utilizada para análise de tráfego de rede. Ele permite capturar e visualizar os dados que estão sendo transmitidos por uma rede em tempo real e também fornece a capacidade de analisar dados previamente capturados. O programa oferece suporte a uma ampla gama de protocolos de rede e é capaz de operar em diversas plataformas, incluindo Windows, macOS e Linux.
+
+O Wireshark é amplamente utilizado por profissionais de redes, administradores de sistemas, analistas de segurança cibernética e qualquer pessoa interessada em compreender o tráfego de rede para solucionar problemas, diagnosticar questões de desempenho ou garantir a segurança da rede.
