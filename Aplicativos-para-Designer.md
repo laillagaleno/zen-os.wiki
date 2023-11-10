@@ -1,4 +1,3 @@
-# Aplicativos para Designer
 Aplicativos para designers são programas de computador que auxiliam profissionais de design gráfico, web design, design de interfaces e outras áreas relacionadas. Eles são usados para criar diferentes elementos visuais, como logotipos, ilustrações, protótipos de aplicativos e sites, materiais de marketing e publicidade, entre outros. 
 
 Esses aplicativos são importantes para estudantes de Ciências da Computação e áreas correlacionadas por diversos motivos, como no desenvolvimento da capacidade de comunicação visual, uma vez que esses profissionais devem saber se comunicar de forma clara e concisa, utilizando ferramentas como essas para criar projetos visuais atraentes, informativos e eficazes. 
