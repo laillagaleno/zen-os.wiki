@@ -1,0 +1,8 @@
+Motor de jogo é um conjunto de ferramentas e bibliotecas que permite aos desenvolvedores criar jogos eletrônicos de todos os tamanhos e complexidades, ao fornecer uma base para o desenvolvimento de jogos, incluindo recursos para: renderização gráfica 2D e 3D em tempo real; simulação física, como colisões, gráfica e vento; reproduzir som; sistemas de animação; ferramentas de depuração de código e muito mais. 
+
+A utilização dessas ferramentas possibilita aos estudantes de Ciência da Computação aprender e aplicarem seus conhecimento em diferentes áreas, como geometria, matemática, física, lógica de programação, processamento de imagens, entre outros, além de conhecerem a indústria de desenvolvimento de jogos. Por isso, nossa distro fornece um motor de jogo de código aberto para que os usuários possam aprender sobre esses conceitos.
+
+## Godot
+Godot é um motor de jogo de código aberto e multiplataforma desenvolvido pela Godot Engine Foundation. Ele é gratuito para uso pessoal e comercial e está disponível para Windows, macOS, Linux, Android, iOS, web e consoles. Godot é um motor de jogo completo que oferece uma variedade de recursos para desenvolvedores de jogos de todos os níveis de experiência. Ele inclui recursos para renderização gráfica 2D e 3D, física, som, inteligência artificial, animação e muito mais.
+
+Godot é uma boa escolha para desenvolvedores que desejam criar jogos de alta qualidade sem ter que investir em um motor de jogo proprietário. Ele é fácil de aprender e usar, mesmo para iniciantes, e possui uma grande comunidade de desenvolvedores que oferecem suporte e recursos.
