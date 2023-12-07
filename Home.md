@@ -13,7 +13,14 @@ O sistema foi feito utilizando a ferramenta de customização [CUBIC](https://gi
 
 As ferramentas disponíveis no sistema foram divididas em categorias relacionadas as disciplinas do curso, são elas: programação, segurança, redes, design e bancos de dados. Incluindo ferramentas como Figma, PostgreSQL, GCC, Vscode, Inkscape, Node, MySQL, Apache, Warshak, entre outras ferramentas uteis na área. 
 
-## Ferramentas
+## CUBIC
+[Cubic](https://launchpad.net/cubic), ou Custom Ubuntu ISO Creator, é uma GUI que pode ser usada para criar um Ubuntu Live CD (ISO) inicializável personalizado. Embora o aplicativo seja direcionado ao Ubuntu, ele também funciona no Linux Mint é capaz de criar um ISO personalizado do Linux Mint. Este artigo inclui instruções passo a passo sobre como criar seu Ubuntu personalizado usando Cubic.
+
+## Pré-requisitos
+- Uma distro que suporte o CUBIC (Utilizamos o Ubuntu 22.04.3 neste tutorial)
+- ISO da distribuição que você vai customizar
+
+# Próximo poster -> Instalar Cubic
 
 ## 🦸 Autores
 
