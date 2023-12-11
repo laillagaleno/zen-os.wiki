@@ -84,7 +84,7 @@ O [Godot](https://godotengine.org/) é um motor de jogo de código aberto e mult
 - Virtual Box
 - Uma distro que suporte o CUBIC (Utilizamos o Ubuntu 20.04 neste tutorial)
 
-**Próximo poster -> [Como instalar o CUBIC?](https://github.com/laillagaleno/zen-os/wiki/2.-Como-instalar-o-CUBIC%3F)**
+**Próximo poster -> [Como instalar o CUBIC?](https://github.com/laillagaleno/zen-os/wiki/1.-Como-instalar-o-CUBIC%3F)**
 
 ## 🦸 Autores
 
