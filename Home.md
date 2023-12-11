@@ -7,7 +7,7 @@
 | Baixar ISO | [ZEN OS](https://drive.google.com/drive/folders/1HWaw9LrVLXSPrDiYClvZFp04NxN6KnoU)|
 
 <p align="center">
-  <img alt="Capa do Zen OS" width="25%" src="https://github.com/laillagaleno/zen-os/blob/main/zen-os.svg"/>
+  <img alt="Capa do Zen OS" width="50%" src="https://github.com/laillagaleno/zen-os/blob/main/zen-os.svg"/>
 </p>
 
 <h1 align="center"> 
@@ -88,5 +88,5 @@ O [Godot](https://godotengine.org/) é um motor de jogo de código aberto e mult
 
 ## 🦸 Autores
 
-[<img src="https://avatars.githubusercontent.com/u/81526654?v=4" width=115 > <br> <sub> Adrian Mouzinho </sub>](https://github.com/adrianmouzinho) |  [<img src="https://avatars.githubusercontent.com/u/82004991?s=400&u=969fc7d5e3ea0960bae5af72e9bf3316901bc0ac&v=4" width=115 > <br> <sub> Lailla Galeno </sub>](https://github.com/laillagaleno) | [<img src="https://avatars.githubusercontent.com/u/70243609?v=4" width=115 > <br> <sub> Matheus Tavares</sub>](https://github.com/MtAraujo) | [<img src="https://avatars.githubusercontent.com/u/84451644?v=4" width=115 > <br> <sub> Thiago de Aquino</sub>](https://github.com/Thilaq) | [<img src="https://avatars.githubusercontent.com/u/81340032?v=4" width=115 > <br> <sub> Willame Mouzinho </sub>](https://github.com/willamemouzinho) |
+[<img src="https://avatars.githubusercontent.com/u/81526654?v=4" width=115 > <br> <sub> Adrian Mouzinho (20211BCC0008)</sub>](https://github.com/adrianmouzinho) |  [<img src="https://avatars.githubusercontent.com/u/82004991?s=400&u=969fc7d5e3ea0960bae5af72e9bf3316901bc0ac&v=4" width=115 > <br> <sub> Lailla Galeno (20211BCC0041) </sub>](https://github.com/laillagaleno) | [<img src="https://avatars.githubusercontent.com/u/70243609?v=4" width=115 > <br> <sub> Matheus Tavares (20201BCC0024)</sub>](https://github.com/MtAraujo) | [<img src="https://avatars.githubusercontent.com/u/84451644?v=4" width=115 > <br> <sub> Thiago de Aquino (20211BCC0011)</sub>](https://github.com/Thilaq) | [<img src="https://avatars.githubusercontent.com/u/81340032?v=4" width=115 > <br> <sub> Willame Mouzinho () </sub>](https://github.com/willamemouzinho) |
 | :---: | :---: | :---: | :---: | :---: |
