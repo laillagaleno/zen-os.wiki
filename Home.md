@@ -48,9 +48,6 @@ O [JDK](https://www.oracle.com/br/java/technologies/downloads/) simplifica o des
 #### Node.js
 [Node.js](https://nodejs.org/en) é um ambiente de desenvolvimento JavaScript, conhecido pela eficiência na criação de aplicativos de rede rápidos e escaláveis. Atende à demanda crescente por desenvolvimento web moderno.
 
-#### Apache
-O servidor web [Apache](https://www.apache.org/) é essencial para capacitar alunos a configurar e gerenciar servidores web, adquirindo habilidades fundamentais para Ciência da Computação e administração de sistemas.
-
 ### Controle de Versão
 
 #### Git
