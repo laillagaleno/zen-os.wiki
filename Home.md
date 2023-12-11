@@ -84,10 +84,10 @@ O `ifconfig` é uma ferramenta para configuração de interfaces de rede em sist
 O [Godot](https://godotengine.org/) é um motor de jogo de código aberto e multiplataforma, adequado para desenvolvedores de jogos de todos os níveis. Oferece recursos abrangentes para gráficos 2D e 3D, física, som, animação e inteligência artificial.
 
 ## Pré-requisitos
+- Virtual Box
 - Uma distro que suporte o CUBIC (Utilizamos o Ubuntu 20.04 neste tutorial)
 
 **Próximo poster -> [Como instalar o CUBIC?](https://github.com/laillagaleno/zen-os/wiki/2.-Como-instalar-o-CUBIC%3F)**
-
 
 ## 🦸 Autores
 
