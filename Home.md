@@ -7,7 +7,7 @@
 </h1>
 
 ## 💻 Sobre o projeto
-Zen OS é uma distribuição Linux baseada em Ubuntu 22.04.3., feito por estudantes do Curso de Ciência da Computação do Instituto Federal de Educação, Ciência e Tecnologia do Maranhão - Campus Imperatriz (IFMA), como trabalho final da disciplina de Sistemas Operacionais ministrada pelo professor [Paulo Henrique Barbosa](https://github.com/agenteph).
+Zen OS é uma distribuição Linux baseada em Ubuntu 20.04, feito por estudantes do Curso de Ciência da Computação do Instituto Federal de Educação, Ciência e Tecnologia do Maranhão - Campus Imperatriz (IFMA), como trabalho final da disciplina de Sistemas Operacionais ministrada pelo professor [Paulo Henrique Barbosa](https://github.com/agenteph).
 
 O sistema foi feito utilizando a ferramenta de customização [CUBIC](https://github.com/PJ-Singh-001/Cubic), para atender às demandas de estudantes de Ciência da Computação e áreas afins, oferecendo uma ampla gama de ferramentas e recursos que são comumente utilizados nas disciplinas da área.
 
@@ -77,7 +77,7 @@ O `ifconfig` é uma ferramenta para configuração de interfaces de rede em sist
 O [Godot](https://godotengine.org/) é um motor de jogo de código aberto e multiplataforma, adequado para desenvolvedores de jogos de todos os níveis. Oferece recursos abrangentes para gráficos 2D e 3D, física, som, animação e inteligência artificial.
 
 ## Pré-requisitos
-- Uma distro que suporte o CUBIC (Utilizamos o Ubuntu 22.04.3 neste tutorial)
+- Uma distro que suporte o CUBIC (Utilizamos o Ubuntu 20.04 neste tutorial)
 
 **Próximo poster -> [Como instalar o CUBIC?](https://github.com/laillagaleno/zen-os/wiki/2.-Como-instalar-o-CUBIC%3F)**
 
