@@ -4,7 +4,7 @@
 | Professor:  | [Paulo Henrique Barbosa](https://github.com/agenteph)  |
 | Turma:  | BCC 2021 |
 | Período:  | 6° |
-| Baixar ISO | [ZEN OS](https://drive.google.com/drive/folders/1HWaw9LrVLXSPrDiYClvZFp04NxN6KnoU)|
+| Baixar ISO | [ZEN OS](https://drive.google.com/file/d/16DHAPO265CsLqVfr-SYWoTvOG913a3uu/view)|
 
 <p align="center">
   <img alt="Capa do Zen OS" width="50%" src="https://github.com/laillagaleno/zen-os/blob/main/zen-os.svg"/>
