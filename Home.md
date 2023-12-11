@@ -4,6 +4,7 @@
 | Professor:  | [Paulo Henrique Barbosa](https://github.com/agenteph)  |
 | Turma:  | BCC 2021 |
 | Período:  | 6° |
+| Baixar ISO | [ZEN OS](https://drive.google.com/drive/folders/1HWaw9LrVLXSPrDiYClvZFp04NxN6KnoU)|
 
 <p align="center">
   <img alt="Capa do Zen OS" width="25%" src="https://github.com/laillagaleno/zen-os/blob/main/zen-os.svg"/>
@@ -13,12 +14,14 @@
   <a href="">🚀 O Sistema Operacional feito por quem entende</a>
 </h1>
 
+
 ## 💻 Sobre o projeto
 **Zen OS** é uma distribuição Linux baseada em **Ubuntu 20.04**, feito por estudantes do Curso de Ciência da Computação do Instituto Federal de Educação, Ciência e Tecnologia do Maranhão - Campus Imperatriz (IFMA), como trabalho final da disciplina de Sistemas Operacionais ministrada pelo professor [Paulo Henrique Barbosa](https://github.com/agenteph).
 
 O sistema foi feito utilizando a ferramenta de customização **[CUBIC](https://github.com/PJ-Singh-001/Cubic)**, para atender às demandas de estudantes de Ciência da Computação e áreas afins, oferecendo uma ampla gama de ferramentas e recursos que são comumente utilizados nas disciplinas da área.
 
 As ferramentas disponíveis no sistema foram divididas em categorias relacionadas as disciplinas do curso, são elas: programação, redes, design e bancos de dados. Incluindo ferramentas como Figma, PostgreSQL, GCC, Vscode, Inkscape, Node, MySQL, Warshak, entre outras ferramentas uteis na área. 
+
 ## Ferramentas
 
 ### Design
