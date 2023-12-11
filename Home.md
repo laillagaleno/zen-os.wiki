@@ -58,9 +58,6 @@ O [Git](https://git-scm.com/) é uma ferramenta de controle de versão amplament
 #### VSCode (Visual Studio Code)
 O [VSCode](https://code.visualstudio.com/) é um editor de código gratuito, de código aberto e altamente personalizável, amplamente utilizado pela comunidade de desenvolvedores. Suporta diversas linguagens e é conhecido por sua agilidade e eficiência.
 
-#### VisuAlg
-O [VisuAlg](https://www.apoioinformatica.inf.br/visu/) é um ambiente educacional para aprendizado de algoritmos. Ideal para iniciantes, utiliza pseudocódigo para ensinar lógica de programação.
-
 ### Banco de Dados
 
 #### MySQL
