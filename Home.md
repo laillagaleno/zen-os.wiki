@@ -14,7 +14,7 @@ O sistema foi feito utilizando a ferramenta de customização [CUBIC](https://gi
 As ferramentas disponíveis no sistema foram divididas em categorias relacionadas as disciplinas do curso, são elas: programação, segurança, redes, design e bancos de dados. Incluindo ferramentas como Figma, PostgreSQL, GCC, Vscode, Inkscape, Node, MySQL, Apache, Warshak, entre outras ferramentas uteis na área. 
 ## Ferramentas
 
-### Design de Interface e Experiência do Usuário (UI/UX)
+### Design
 
 #### Figma
 O [Figma](https://www.figma.com/) é um aplicativo baseado em vetores utilizado para design de interface e experiência do usuário (UI/UX). Popular entre designers, oferece prototipagem e design de interfaces de forma colaborativa e acessível. Essencial para usuários que buscam se familiarizar com as ferramentas do mercado.
